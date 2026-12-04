@@ -202,16 +202,16 @@ function showRoundResult() {
 
   area.innerHTML = `
     <div class="card-game max-w-600" style="margin:0 auto">
-      <div style="font-size:3rem; margin-bottom:8px">⏱️</div>
-      <h2 style="color:${team.color}; margin-bottom:8px">Čas!</h2>
-      <p class="text-muted mb-24">Uhodl tým <strong style="color:${team.color}">${team.name}</strong> termín?</p>
-      <h3 style="font-size:2rem; margin-bottom:24px; color:var(--text)">${card.term}</h3>
+      <div style="font-size:2.2rem; margin-bottom:4px">⏱️</div>
+      <h2 style="color:${team.color}; margin-bottom:4px">Čas!</h2>
+      <p class="text-muted mb-12">Uhodl tým <strong style="color:${team.color}">${team.name}</strong> termín?</p>
+      <h3 style="font-size:clamp(1.4rem,5vw,2rem); margin-bottom:12px; color:var(--text)">${card.term}</h3>
       ${guessingTeamHtml}
-      <div class="flex gap-16 mt-24 justify-center">
+      <div class="mt-16" style="display:flex; flex-direction:column; gap:12px">
         <div id="resultBtnGuessedWrap" ${State.isPublic ? 'style="display:none"' : ''}>
-          <button class="btn btn-success btn-lg" id="btnGuessed">✓ Uhodli! (+${card.points}b)</button>
+          <button class="btn btn-success btn-lg w-full" id="btnGuessed">✓ Uhodli! (+${card.points}b)</button>
         </div>
-        <button class="btn btn-danger btn-lg" id="btnNotGuessed">✕ Neuhodli</button>
+        <button class="btn btn-danger btn-lg w-full" id="btnNotGuessed">✕ Neuhodli</button>
       </div>
     </div>
   `;
