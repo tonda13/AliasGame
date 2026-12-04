@@ -1,0 +1,2 @@
+# Server-side files that deploy.sh must never upload or delete (DB credentials)
+api/config.php
